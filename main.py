@@ -1,3 +1,8 @@
+'''
+qr r code generator 
+'''
+
+
 import qrcode
 
 url = input("Enter the URL : ").strip()
