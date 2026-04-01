@@ -15,3 +15,5 @@ img = qr.make_image()
 img.save(file_path)
 
 print("QR COde was Generated")
+
+print("END")
