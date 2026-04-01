@@ -1,5 +1,5 @@
 '''
-qr r code generator 
+qr code generator 
 '''
 
 
